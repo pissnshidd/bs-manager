@@ -101,7 +101,7 @@ export function bsArm64ModsUnavailable(manifest: BsArm64Manifest | undefined, bs
 }
 
 /**
- * Installs the native ARM64 runtime from https://github.com/DaVarga/bs-arm64 into a
+ * Installs the native ARM64 runtime from https://github.com/pissnshidd/bs-arm64 into a
  * Beat Saber instance. The release matching the selected Proton build is downloaded,
  * verified and unpacked into BSManager's cache, and its bs-arm64.sh does the rest.
  */

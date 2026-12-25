@@ -1,10 +1,10 @@
 /**
  * Native ARM64 build of Beat Saber for ARM64 Proton (e.g. the Steam Frame).
- * The runtime itself lives in https://github.com/DaVarga/bs-arm64; BSManager
+ * The runtime itself lives in https://github.com/pissnshidd/bs-arm64; BSManager
  * downloads its release matching the selected Proton build and runs its installer.
  */
 
-export const BS_ARM64_REPOSITORY = "DaVarga/bs-arm64";
+export const BS_ARM64_REPOSITORY = "pissnshidd/bs-arm64";
 
 // bs-arm64-manifest.json of a release (0.3.2 and later): what the release was tested with
 export const BS_ARM64_MANIFEST_ASSET = "bs-arm64-manifest.json";
@@ -28,7 +28,7 @@ export interface BsArm64Manifest {
 // When GitHub can't be reached
 export const BS_ARM64_FALLBACK_MANIFEST: Pick<BsArm64Manifest, "bsVersions" | "bsipaVersions"> = {
     bsVersions: ["1.44.1"],
-    bsipaVersions: ["4.3.7"],
+    bsipaVersions: ["4.3.8"],
 };
 
 export enum BsArm64Unsupported {

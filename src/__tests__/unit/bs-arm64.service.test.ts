@@ -76,8 +76,8 @@ describe("bs-arm64 manifest", () => {
         expect(bsArm64Supported(manifest).bsVersions).toEqual(["1.40.9", "1.41.1", "1.44.1"]);
     });
 
-    it("falls back to 1.44.1 and BSIPA 4.3.7 for releases without a manifest", () => {
-        expect(bsArm64Supported(undefined)).toEqual({ bsVersions: ["1.44.1"], bsipaVersions: ["4.3.7"] });
+    it("falls back to 1.44.1 and BSIPA 4.3.8 for releases without a manifest", () => {
+        expect(bsArm64Supported(undefined)).toEqual({ bsVersions: ["1.44.1"], bsipaVersions: ["4.3.8"] });
     });
 
     it("offers mod support for a BSIPA version the release was tested with", () => {
@@ -90,7 +90,7 @@ describe("bs-arm64 manifest", () => {
 
     it("installs without mods for an untested BSIPA version", () => {
         expect(bsArm64ModsUnavailable(manifest, "4.3.8")).toBe(BsArm64ModsUnavailable.BSIPA_NOT_SUPPORTED);
-        expect(bsArm64ModsUnavailable(undefined, "4.3.8")).toBe(BsArm64ModsUnavailable.BSIPA_NOT_SUPPORTED);
+        expect(bsArm64ModsUnavailable(undefined, "4.3.9")).toBe(BsArm64ModsUnavailable.BSIPA_NOT_SUPPORTED);
     });
 });
 
